@@ -21,6 +21,7 @@ configMap:
   nodeSelector: "{}"
   imagePullSecrets: ""
   affinity: "{}"
+  kipImage: "quay.io/eclipse/kubernetes-image-puller:next"
   tolerations: "[]"
 tolerations: []
 nodeSelector: {}

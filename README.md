@@ -54,6 +54,7 @@ The following values can be set:
 | `configMap.nodeSelector`         | The value of `NODE_SELECTOR` to be set in the ConfigMap      | `"{}"`                                                |
 | `configMap.imagePullSecrets` | The value of `IMAGE_PULL_SECRETS`       | `""` |
 | `configMap.affinity`         | The value of `AFFINITY` to be set in the ConfigMap      | `"{}"`                                                |
+| `configMap.kipImage`      | The value of `KIP_IMAGE` to be set in the ConfigMap   | `quay.io/eclipse/kubernetes-image-puller:next` |
 | `configMap.tolerations`      | The value of `TOLERATIONS` to be set in the ConfigMap   | `"[]"`                                                |
 
 ### Configuration - OpenShift
@@ -76,6 +77,7 @@ The following values can be set:
 | `NODE_SELECTOR` | The value of `NODE_SELECTOR` to be set in the ConfigMap | `"{}"` |
 | `IMAGE_PULL_SECRETS` | The value of `IMAGE_PULL_SECRETS`       | `""` |
 | `AFFINITY` | The value of `AFFINITY` to be set in the ConfigMap | `"{}"` |
+| `configMap.kipImage`      | The value of `KIP_IMAGE` to be set in the ConfigMap   | `quay.io/eclipse/kubernetes-image-puller:next` |
 | `TOLERATIONS` | The value of `TOLERATIONS` to be set in the ConfigMap | `"[]"` |
 
 ### Installation - Helm
